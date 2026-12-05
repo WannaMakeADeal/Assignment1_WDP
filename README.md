@@ -1,7 +1,9 @@
 # Ovol ReportBridge
 
 PS 9g / SCCCI ID 28. A local Python Flask application that converts Ovol's Pronto ERP TXT reports into structured Excel workbooks. Start with `../00_START_HERE.txt` or the instructions below.
+## Week 9 prototype
 
+[Open the fullscreen Ovol ReportBridge prototype](https://www.figma.com/make/aZZz0KFL837n8Cefds6ePj/Ovol-ReportBridge-Prototype?fullscreen=1&t=jQC4rog789FG1Azv-1&code-node-id=0-6)
 ## Run on Windows
 
 1. Install Python 3.12 or newer from python.org and enable the Python launcher.
