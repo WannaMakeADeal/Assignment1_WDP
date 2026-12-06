@@ -37,4 +37,6 @@ Use the user story, screen sequence and expected outcomes above as the prompt in
 
 Ask a teammate to correct `BOARD-01`, then ask whether it is ready to export. Check if they spot and can explain the remaining comment decision without help. Record the observed behaviour, the resulting change and what happened when a teammate tried it again. Link the first frame and revised frame from the shared prototype.
 
-Review evidence: With the quantity set to 25, it was unclear why Save was disabled. We marked the reason as required and added a message explaining what to enter. On retest, Save stayed disabled with a blank reason and worked after a reason was entered. See slide 7 for the before-and-after screenshots.
+**Figma review and refinement:** When we entered `25` and left the reason blank, Save correction stayed grey without explaining why. We revised the screen in Figma Make to label the reason as required and display “Enter a reason to enable Save correction.” Slide 7 shows the actual Figma screen before and after the change.
+
+**Demo verification:** In ReportBridge, we corrected BOARD-01 to `25`, saved a reason, then reviewed and excluded the separate non-data comment with its own reason. The report was then ready to export.
