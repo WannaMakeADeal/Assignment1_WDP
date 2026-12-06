@@ -16,3 +16,11 @@ The earlier report screen offered “Create Excel export” even when a rejected
 The revised primary action opens the first invalid record across the entire report; otherwise it opens the first unresolved source line. A clean report offers export. An empty selection offers a reviewed record entry. The export service still validates every request.
 
 Tests in tests/test_workflow.py place a bad record in position 51, then follow the separate unknown-line, clean and all-excluded states. All 49 regression cases pass. This is a documented tool-assisted change to the reference. Member evaluation and dated peer annotations remain open.
+## Week 9 Figma Make refinement and retest
+
+- **Tool and scope:** Figma Make was used for the shared ReportBridge prototype. This refinement applies to UC03, Ming Kong’s “Correct invalid quantity” screen.
+- **Revision instruction:** Mark “Reason for correction” as required. If the quantity is valid and the reason is blank, show “Enter a reason to enable Save correction.” Keep Save disabled until both entries are valid and preserve the route to the remaining issue after saving.
+- **Before:** After entering `25`, the Save correction button was grey and the form gave no explanation.
+- **After:** The reason field is labelled required and the form explains what the user must enter. Slide 7 of the group PowerPoint shows both Figma screenshots side by side.
+- **Retest:** We entered a reason, saved the correction and returned to Report review. BOARD-01 showed `25` and the remaining comment was still available for review. After excluding the comment, Workbook saved showed three stock records and zero open issues. The Data preview showed the three product rows, including BOARD-01 with quantity `25`.
+- **Prototype:** Use the fullscreen Figma link in the team README.
