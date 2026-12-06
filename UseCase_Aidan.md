@@ -37,6 +37,8 @@ Use the user story, screen sequence and expected outcomes above as the prompt in
 
 Ask a teammate what they would do when export is blocked and which workbook they would reopen after a later correction. Verify they can distinguish the old workbook from the fresh one. Record the observed behaviour, the resulting change and what happened when a teammate tried it again. Link the first frame and revised frame from the shared prototype.
 
+**Figma Make review and refinement (UC04):** The original Workbook saved screen offered Preview Data sheet without explaining where the worksheet would open. The revised button reads Preview saved Data sheet and has helper text that says it opens the worksheet in the browser. The comparison in slide 12 shows the same workbook summary: three stock records, zero open issues and one excluded comment.
+
 **Demo verification:** We exported the reviewed report and opened the workbook’s Data sheet. It contained three product rows, with a numeric quantity of `25` for BOARD-01. The excluded comment was recorded on the Exclusions sheet.
 
 **Prototype:** Open the fullscreen Figma link in the team README and go to Export to Excel.
