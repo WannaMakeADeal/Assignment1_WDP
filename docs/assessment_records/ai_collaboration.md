@@ -24,3 +24,6 @@ Tests in tests/test_workflow.py place a bad record in position 51, then follow t
 - **After:** The reason field is labelled required and the form explains what the user must enter. Slide 7 of the group PowerPoint shows both Figma screenshots side by side.
 - **Retest:** We entered a reason, saved the correction and returned to Report review. BOARD-01 showed `25` and the remaining comment was still available for review. After excluding the comment, Workbook saved showed three stock records and zero open issues. The Data preview showed the three product rows, including BOARD-01 with quantity `25`.
 - **Prototype:** Use the fullscreen Figma link in the team README.
+### Additional Week 9 Figma Make refinements
+
+The team supplied before-and-after Figma screenshots for three additional use cases. The AI revision instruction requested a provisional-count explanation beside import (UC01), source positions that match the editable mapping columns (UC02), and an explicit browser-preview action on the saved workbook screen (UC04). We checked the resulting screens against those requirements. Slides 10–12 document the visual changes. The correction-form refinement and its earlier retest remain documented above and on slide 7.
