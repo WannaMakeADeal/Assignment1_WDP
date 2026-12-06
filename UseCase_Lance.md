@@ -39,6 +39,8 @@ Give a teammate the source line without help. Check whether they can point out w
 
 **Figma Make review and refinement (UC02):** The original mapping screen identified quantity and total value, but the four values in the source line had no position markers. The revised screen numbers the source values 1–4 to match the editable columns and places each sample directly below its heading. The paper row shows position 3 (`120`) mapping to Quantity and position 4 (`456.00`) mapping to Total Value. Slide 11 shows both states.
 
+**Figma retest:** Position 3 matched Quantity (120), and position 4 matched Total Value (456.00). Clicking **Use this mapping** returned to the import form with **Simple delimited TXT** selected.
+
 **Demo verification:** We opened the Simple delimited TXT template in ReportBridge and checked the four headings in order: Item Code, Description, Quantity and Total Value. In the PAPER-A4 example, `120` belongs under Quantity and `456.00` belongs under Total Value. Adil selects this same layout when importing the practice report.
 
 **Prototype:** Open the fullscreen Figma link in the team README and go to Check the mapping.
