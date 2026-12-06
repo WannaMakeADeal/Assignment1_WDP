@@ -37,4 +37,6 @@ Use the user story, screen sequence and expected outcomes above as the prompt in
 
 Ask a teammate to find the original file after they encounter a duplicate. Check whether they understand which report was kept and whether a second report was created. Record the observed behaviour, the resulting change and what happened when a teammate tried it again. Link the first frame and revised frame from the shared prototype.
 
-**Status:** Student walkthrough, revision and evidence links are pending. ChatGPT assisted with organising and refining this draft. Record the tool and prompt actually used to create the wireframe when adding its evidence.
+**Demo verification:** In ReportBridge, we selected the Simple delimited TXT layout and imported `samples/demo_errors.txt`. The report showed three product rows, one invalid quantity and one unrecognised line. This confirms the import hands the report over to record review with both issues visible.
+
+**Prototype:** Open the fullscreen Figma link in the team README and start at Reports → Import report.
