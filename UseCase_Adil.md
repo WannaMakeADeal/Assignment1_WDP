@@ -39,6 +39,8 @@ Ask a teammate to find the original file after they encounter a duplicate. Check
 
 **Figma Make review and refinement (UC01):** The original import screen showed four source lines and three likely records. The preview did not explain what happens to flagged lines and invalid values after import. The revised screen adds a note next to Import & review that labels the record count as provisional and explains what gets checked after import. Slide 10 shows the original and revised import form with the same practice file and layout.
 
+**Figma retest:** Clicking **Import & review** for demo_errors.txt opened the review page with three product rows. It flagged one invalid quantity and one unrecognised line, confirming that the preview count was provisional.
+
 **Demo verification:** In ReportBridge, we selected the Simple delimited TXT layout and imported `samples/demo_errors.txt`. The report showed three product rows, one invalid quantity and one unrecognised line. This confirms the import hands the report over to record review with both issues visible.
 
 **Prototype:** Open the fullscreen Figma link in the team README and start at Reports → Import report.
