@@ -37,4 +37,6 @@ Use the user story, screen sequence and expected outcomes above as the prompt in
 
 Give a teammate the source line without help. Check whether they can point out which fields receive `120` and `456.00` and identify the heading that caused the save error. Record the observed behaviour, the resulting change and what happened when a teammate tried it again. Link the first frame and revised frame from the shared prototype.
 
-**Status:** Student walkthrough, revision and evidence links are pending. ChatGPT assisted with organising and refining this draft. Record the tool and prompt actually used to create the wireframe when adding its evidence.
+**Demo verification:** We opened the Simple delimited TXT template in ReportBridge and checked the four headings in order: Item Code, Description, Quantity and Total Value. In the PAPER-A4 example, `120` belongs under Quantity and `456.00` belongs under Total Value. Adil selects this same layout when importing the practice report.
+
+**Prototype:** Open the fullscreen Figma link in the team README and go to Check the mapping.
