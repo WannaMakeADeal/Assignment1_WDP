@@ -36,7 +36,9 @@ Use the user story, screen sequence and expected outcomes above as the prompt in
 ## Review and refinement evidence
 
 Ask a teammate to find the original file after they encounter a duplicate. Check whether they understand which report was kept and whether a second report was created. Record the observed behaviour, the resulting change and what happened when a teammate tried it again. Link the first frame and revised frame from the shared prototype.
+
 **Figma Make review and refinement (UC01):** The original import screen showed four source lines and three likely records. The preview did not explain what happens to flagged lines and invalid values after import. The revised screen adds a note next to Import & review that labels the record count as provisional and explains what gets checked after import. Slide 10 shows the original and revised import form with the same practice file and layout.
+
 **Demo verification:** In ReportBridge, we selected the Simple delimited TXT layout and imported `samples/demo_errors.txt`. The report showed three product rows, one invalid quantity and one unrecognised line. This confirms the import hands the report over to record review with both issues visible.
 
 **Prototype:** Open the fullscreen Figma link in the team README and start at Reports → Import report.
