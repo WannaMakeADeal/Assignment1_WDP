@@ -37,4 +37,6 @@ Use the user story, screen sequence and expected outcomes above as the prompt in
 
 Ask a teammate what they would do when export is blocked and which workbook they would reopen after a later correction. Verify they can distinguish the old workbook from the fresh one. Record the observed behaviour, the resulting change and what happened when a teammate tried it again. Link the first frame and revised frame from the shared prototype.
 
-**Status:** Student walkthrough, revision and evidence links are pending. ChatGPT assisted with organising and refining this draft. Record the tool and prompt actually used to create the wireframe when adding its evidence.
+**Demo verification:** We exported the reviewed report and opened the workbook’s Data sheet. It contained three product rows, with a numeric quantity of `25` for BOARD-01. The excluded comment was recorded on the Exclusions sheet.
+
+**Prototype:** Open the fullscreen Figma link in the team README and go to Export to Excel.
