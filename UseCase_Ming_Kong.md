@@ -37,4 +37,4 @@ Use the user story, screen sequence and expected outcomes above as the prompt in
 
 Ask a teammate to correct `BOARD-01`, then ask whether it is ready to export. Check if they spot and can explain the remaining comment decision without help. Record the observed behaviour, the resulting change and what happened when a teammate tried it again. Link the first frame and revised frame from the shared prototype.
 
-**Status:** Student walkthrough, revision and evidence links are pending. ChatGPT assisted with organising and refining this draft. Record the tool and prompt actually used to create the wireframe when adding its evidence.
+Review evidence: With the quantity set to 25, it was unclear why Save was disabled. We marked the reason as required and added a message explaining what to enter. On retest, Save stayed disabled with a blank reason and worked after a reason was entered. See slide 7 for the before-and-after screenshots.
