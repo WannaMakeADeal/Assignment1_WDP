@@ -39,6 +39,8 @@ Ask a teammate what they would do when export is blocked and which workbook they
 
 **Figma Make review and refinement (UC04):** The original Workbook saved screen offered Preview Data sheet without explaining where the worksheet would open. The revised button reads Preview saved Data sheet and has helper text that says it opens the worksheet in the browser. The comparison in slide 12 shows the same workbook summary: three stock records, zero open issues and one excluded comment.
 
+**Figma retest:** Clicking **Preview saved Data sheet** opened the Data worksheet in the browser. It showed three product rows, including BOARD-01 with quantity 25, matching the saved workbook summary.
+
 **Demo verification:** We exported the reviewed report and opened the workbook’s Data sheet. It contained three product rows, with a numeric quantity of `25` for BOARD-01. The excluded comment was recorded on the Exclusions sheet.
 
 **Prototype:** Open the fullscreen Figma link in the team README and go to Export to Excel.
